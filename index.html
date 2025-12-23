@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>今日菜单</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">Taste·菜单</div>
+        <div class="nav-actions">
+          <button class="ghost">外卖</button>
+          <button class="primary">在线预约</button>
+        </div>
+      </nav>
+      <div class="hero-content">
+        <p class="eyebrow">本周主厨推荐</p>
+        <h1>清爽、轻盈、充满香气的当季菜单</h1>
+        <p class="subtitle">
+          精选 18 道餐品，搭配 4 款手作饮品。支持筛选口味，快速找到最适合你的组合。
+        </p>
+        <div class="hero-actions">
+          <button class="primary">查看全菜单</button>
+          <button class="ghost">收藏菜单</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="filters">
+        <h2>按口味筛选</h2>
+        <div class="filter-group" role="tablist">
+          <button class="filter active" data-filter="all">全部</button>
+          <button class="filter" data-filter="fresh">清爽</button>
+          <button class="filter" data-filter="spicy">微辣</button>
+          <button class="filter" data-filter="sweet">微甜</button>
+          <button class="filter" data-filter="vegan">植物</button>
+        </div>
+      </section>
+
+      <section class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="fresh">
+          <div class="card-header">
+            <h3>柚香生煎扇贝</h3>
+            <span class="price">¥68</span>
+          </div>
+          <p class="description">搭配柚子油与嫩菠菜，入口清爽，带一丝甘甜。</p>
+          <div class="tags">
+            <span>清爽</span>
+            <span>主厨推荐</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="spicy">
+          <div class="card-header">
+            <h3>辣味牛肋小汉堡</h3>
+            <span class="price">¥52</span>
+          </div>
+          <p class="description">低温慢煮牛肋，搭配青椒辣酱与烟熏芝士。</p>
+          <div class="tags">
+            <span>微辣</span>
+            <span>高蛋白</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sweet">
+          <div class="card-header">
+            <h3>莓果酸奶碗</h3>
+            <span class="price">¥38</span>
+          </div>
+          <p class="description">希腊酸奶配上莓果与蜜坚果，轻甜不腻。</p>
+          <div class="tags">
+            <span>微甜</span>
+            <span>早餐</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="vegan">
+          <div class="card-header">
+            <h3>香烤南瓜藜麦</h3>
+            <span class="price">¥46</span>
+          </div>
+          <p class="description">南瓜与藜麦的暖胃组合，加入柠檬薄荷提味。</p>
+          <div class="tags">
+            <span>植物</span>
+            <span>轻食</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="fresh">
+          <div class="card-header">
+            <h3>青柠海盐烤鱼</h3>
+            <span class="price">¥74</span>
+          </div>
+          <p class="description">酥脆鱼皮裹着青柠海盐，搭配时蔬与香草汁。</p>
+          <div class="tags">
+            <span>清爽</span>
+            <span>低脂</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="spicy">
+          <div class="card-header">
+            <h3>香辣番茄汤面</h3>
+            <span class="price">¥42</span>
+          </div>
+          <p class="description">番茄浓汤里加入罗勒与小辣椒，暖身又醒胃。</p>
+          <div class="tags">
+            <span>微辣</span>
+            <span>暖胃</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>想要定制你的专属套餐？</h2>
+          <p>告诉我们你的口味偏好，厨师会为你搭配 3 道菜 + 1 款饮品。</p>
+        </div>
+        <button class="primary">开始定制</button>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Taste·菜单</strong>
+        <p>营业时间 10:00 - 22:00 · 支持自取与配送</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">关于我们</a>
+        <a href="#">联系方式</a>
+        <a href="#">会员计划</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
